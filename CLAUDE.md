@@ -17,9 +17,11 @@ documento privado de handover — peça o link ao Marcelo.
   Enquanto a planilha não tiver a coluna `Entrada`, o outlet fica desligado
   (o site não inventa data).
 - Campanha com data: bloco `const PROMO_CAMP` (datas em `-03:00`, vira sozinha
-  no navegador do visitante). Black Friday 27/11/2026: 45% no site, 50% em
-  roupas (`ehRoupa`) e nos itens há 6+ meses no site (`BF_PARADOS`); acabou,
-  o site volta sozinho ao desconto da planilha.
+  no navegador do visitante). Pisos extras opcionais: `roupas` (`ehRoupa`) e
+  `parados` (lista `PROMO_PARADOS`, itens há 6+ meses no site, tirada do
+  histórico diário do data.csv — recalcular a cada campanha). Acabou, o site
+  volta sozinho ao desconto da planilha. Histórico: Black Friday 27/11 (45% +
+  50%), Fim de Ano 14/12 06:00–23:59 (40% + 50%).
 - Visual: bloco CSS "v7 — LAYOUT NOVO" no fim do `<style>` (camada aditiva).
   A faixa "30% OFF em tudo" usa o banner original (pedido do dono).
 - Estojo com coluna B vazia e "R$ 175,92" no fim do nome: esse valor é o

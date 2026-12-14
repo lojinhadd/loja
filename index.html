@@ -1195,6 +1195,59 @@
   body.camp-bf .discount-tag,
   html[data-theme="dark"] body.camp-bf .discount-tag { background: #0a0a0a; color: #facc15; box-shadow: 0 0 0 1px rgba(250,204,21,.5); }
   body.camp-bf .ticker-wrap, html[data-theme="dark"] body.camp-bf .ticker-wrap { background: #0a0a0a; color: #facc15; border-bottom: 1px solid rgba(250,204,21,.35); }
+
+  /* ── Tema "festa" (Fim de Ano 14/12): azul-noite + champanhe + confete ── */
+  .promo-masthead-festa {
+    background:
+      radial-gradient(circle at 12% 22%, rgba(250,204,21,.9) 0 1.5px, transparent 2.5px),
+      radial-gradient(circle at 78% 18%, rgba(244,114,182,.9) 0 1.5px, transparent 2.5px),
+      radial-gradient(circle at 64% 82%, rgba(103,232,249,.9) 0 1.5px, transparent 2.5px),
+      radial-gradient(circle at 30% 70%, rgba(255,255,255,.8) 0 1px, transparent 2px),
+      radial-gradient(circle at 90% 60%, rgba(250,204,21,.8) 0 1px, transparent 2px),
+      radial-gradient(120% 160% at 0% 0%,   rgba(250,204,21,.20) 0%, transparent 55%),
+      radial-gradient(120% 160% at 100% 100%, rgba(99,102,241,.35) 0%, transparent 55%),
+      #0b1026;
+    background-size: 90px 90px, 110px 110px, 130px 130px, 70px 70px, 150px 150px, auto, auto, auto;
+    border: 1px solid rgba(253,230,138,.45);
+    box-shadow: 0 12px 40px rgba(11,16,38,.55), 0 0 50px rgba(250,204,21,.12);
+    color: #f8fafc;
+  }
+  .promo-masthead-festa .promo-mark { border-right-color: rgba(253,230,138,.35); }
+  .promo-masthead-festa .promo-mark-big {
+    background: linear-gradient(175deg, #fffbeb 0%, #fde68a 35%, #f59e0b 60%, #fde68a 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent; color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(0 2px 0 rgba(0,0,0,.5)) drop-shadow(0 0 14px rgba(250,204,21,.45));
+    letter-spacing: -.02em;
+  }
+  .promo-masthead-festa .promo-mark-sub { color: #fde68a; opacity: 1; letter-spacing: .22em; font-weight: 800; }
+  .promo-masthead-festa .promo-kicker { color: #fde68a; opacity: 1; }
+  .promo-masthead-festa .promo-kicker::before { content: '✨ '; }
+  .promo-masthead-festa .promo-headline em { background: #fde68a; color: #0b1026; box-shadow: 0 0 22px rgba(250,204,21,.35); }
+  .promo-masthead-festa .promo-sub { color: #e2e8f0; opacity: 1; }
+  .promo-masthead-festa .promo-sub strong { color: #fde68a; }
+  .promo-masthead-festa .promo-cta { background: linear-gradient(100deg, #fde68a, #f59e0b); color: #0b1026; font-weight: 800; box-shadow: 0 2px 16px rgba(250,204,21,.40); }
+  .promo-masthead-festa .promo-clock-label { color: #fde68a; opacity: 1; }
+  .promo-masthead-festa .promo-digit { background: rgba(255,255,255,.06); border-color: rgba(253,230,138,.45); }
+  .promo-masthead-festa .promo-digit b    { color: #fff; }
+  .promo-masthead-festa .promo-digit span { color: #fde68a; opacity: 1; }
+  .promo-masthead-festa::after { background: linear-gradient(100deg, transparent, rgba(253,230,138,.22), transparent); }
+  .cat-tab.tab-festa { background: linear-gradient(118deg, #0b1026, #312e81); color: #fde68a; border: 1px solid rgba(253,230,138,.55); }
+  .cat-tab.tab-festa:hover { color: #fff7d6; }
+  .cat-tab.tab-festa.active { color: #fde68a; box-shadow: 0 0 0 3px rgba(253,230,138,.30), 0 0 18px rgba(250,204,21,.30); }
+  .card.promo-card-festa { box-shadow: 0 0 0 1px rgba(253,230,138,.6), var(--shadow); }
+  .card.promo-card-festa::after {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, #fde68a, #f472b6, #67e8f9, #fde68a); z-index: 3;
+  }
+  .card.promo-card-festa:hover { box-shadow: 0 0 0 2px #fde68a, var(--shadow-lg); }
+  .promo-flag-festa { background: #0b1026; color: #fde68a; border: 1px solid rgba(253,230,138,.6); }
+  .promo-strip-festa { background: #0b1026; color: #f1f5f9; border: 1px solid rgba(253,230,138,.45); }
+  .promo-strip-festa strong { color: #fde68a; }
+  body.camp-festa .discount-tag,
+  html[data-theme="dark"] body.camp-festa .discount-tag { background: #0b1026; color: #fde68a; box-shadow: 0 0 0 1px rgba(253,230,138,.5); }
+  body.camp-festa .ticker-wrap, html[data-theme="dark"] body.camp-festa .ticker-wrap { background: #0b1026; color: #fde68a; border-bottom: 1px solid rgba(253,230,138,.35); }
   .promo-pais { background: linear-gradient(118deg, #0d2137 0%, #17395c 52%, #2b5f86 100%); }
 
   /* marca da campanha (numerais grandes tipo marketplace) */
@@ -1906,22 +1959,23 @@ const LS_CART_KEY = 'loja_cart_v2';
 // Tudo que precisa de ajuste de data/desconto está AQUI.
 // As datas usam fuso -03:00 (Brasília) e valem para qualquer visitante.
 // ============================================================
-const CAT_CAMP = '🖤 Black Friday';
+const CAT_CAMP = '🎆 Fim de Ano';
 const CAT_PAIS = '👔 Dia dos Pais';
 
+// Histórico: 09.09 (40%, tema neon) · Black Friday 27/11 (45% + 50% roupas/parados, tema bf).
 const PROMO_CAMP = {
   cat:   CAT_CAMP,
-  label: 'BLACK',            // aparece no numeral grande e nos selos
-  marca: 'FRIDAY',           // legenda sob o numeral
-  nome:  'Black Friday',     // nome por extenso nos textos
-  emoji: '🖤',
-  tema:  'bf',               // identidade visual (classes *-bf no CSS)
-  discount: 0.45,            // site INTEIRO neste percentual enquanto durar
+  label: 'FESTA',            // aparece no numeral grande e nos selos
+  marca: 'FIM DE ANO',       // legenda sob o numeral
+  nome:  'Promoção de Fim de Ano',
+  emoji: '🎆',
+  tema:  'festa',            // identidade visual (classes *-festa no CSS)
+  discount: 0.40,            // site INTEIRO neste percentual enquanto durar
   roupas:   0.50,            // roupas (Moda & Calçados, sem calçado/bolsa/mochila/boné) — ehRoupa()
-  parados:  0.50,            // há 6+ meses no site (lista BF_PARADOS, tirada do histórico do data.csv)
-  start:  new Date('2026-11-27T00:00:00-03:00').getTime(), // sexta 27/11
-  end:    new Date('2026-11-27T23:59:59-03:00').getTime(), // fim do dia 27/11 — depois volta sozinho ao desconto da planilha
-  teaser: false,
+  parados:  0.50,            // há 6+ meses no site (lista PROMO_PARADOS, tirada do histórico do data.csv)
+  start:  new Date('2026-12-14T06:00:00-03:00').getTime(), // segunda 14/12 às 6h
+  end:    new Date('2026-12-14T23:59:59-03:00').getTime(), // fim do dia 14/12 — depois volta sozinho ao desconto da planilha
+  teaser: false,             // antes das 6h o site segue normal (30%), sem aviso
   size:   56,                // itens na vitrine (2 páginas de 28)
 };
 
@@ -2754,23 +2808,23 @@ function siteDiscount() {
 
 // Desconto de UM produto. Itens de Dia dos Pais têm piso de 35% e
 // acompanham o desconto global sempre que ele for maior (é o caso durante a campanha).
-// ---- Black Friday: roupas e peças paradas há muito tempo ----
+// ---- Campanha: roupas e peças paradas há muito tempo (pisos extras do PROMO_CAMP) ----
 // Roupa = categoria Moda & Calçados, menos calçado, bolsa, mochila, boné e o que caiu lá por engano.
-const NAO_ROUPA = /\b(melissa|chinelo|tamanco|scarpin|sandalia|sapatilha|sapato|bota|tenis|papete|calcados|crocs|pe ?direito|classico (amarelo|verde|azul)|mochila|bolsa|tote|keune|joelheira|bone|bucket|gorro|sabonete)\b/;
+const NAO_ROUPA = /\b(melissa|chinelo|tamanco|scarpin|sandalia|sapatilha|sapato|bota|tenis|papete|calcados|crocs|pe ?direito|classico (amarelo|verde|azul)|mochila|bolsas?|bolsinha|tote|keune|joelheira|bone|bucket|gorro|sabonete|estojo|carteira|cinto|oculos|pochete|necessaire|chapeu|mule|mocassim|sapatenis|rasteirinha)\b/;
 function ehRoupa(p) {
   return p.category === 'Moda & Calçados' && !NAO_ROUPA.test(normTxt(p.nomePlanilha || p.name));
 }
-// Produtos ativos que estão no site há 6 meses ou mais (primeira aparição no
-// histórico do data.csv, levantada em 27/11/2026). Casa pelo nome da planilha.
-const BF_PARADOS = new Set(["amaciante de calos spa dos pés cora alto poder pistache gel 100ml", "apice ativador modelador antifrizz mirra fix hidratação brilho .", "apice cachos shampoo nutritivo - 300ml", "apice creme de pentear nutritivo crespo power hidratação nutrição", "apice crespo power gelatina umidificadora e ativadora 300 ml", "aplique cromado retrovisor ld f250", "ativador e modelador antifrizz cachos 500g apse apice", "bandana babador com mordedor buba algodão estampado animais", "barbours vitamina c clarifer gel - vitamina c gel clareador 100ml gel", "bernardi pra' dei salt conegliano valdobbiadene brut 750ml", "body luxo manga única ombro só franzido premium mula manca", "body splash living grace desodorante colônia 200ml", "boticário cuide-se bem creme de pentear babosa 200ml", "cachepot de cimento cinza com texturas e desenhos", "cafeteira venus italiana de aço inox bialetti 4 xícaras", "café torrado moído gourmet bialetti 100% arábica moka 250g", "calca lg y0srb malha laise foi, bg120, tamanho 04", "calça de viscose pareô estampado", "calça jeans forum paul slim fit masculina | tamanho 46", "calça legging body for sure com cós transpassado 360° azul .. tamanho m", "calção adidas estro 19 infantil", "camisa regular fit shirt turquoise - tamanho g", "camiseta , assinatura la martin amarelo , sol , stone , tamanho g .", "camiseta masculina esportiva ace com refletivo plus size preta", "camiseta masculina tech ultrafresh - preto m", "camiseta masculino adams manga curta básica dry", "camiseta overcome gothic rose preta- tamanho g", "camisola selva - girafa", "camisola selva - girafa – nappô", "castiçal pedestal ferro preto mesa bancadas", "chinelo crocs bayaband slide black/white", "chinelo pédireito unissex nº. 39/40", "co wash limpeza suave crespo power 300ml apice", "condicionador apse acidificante nutri waves 300ml", "condicionador hidratante scalp care 300ml - apice", "conj kit trio vasos decorativos em poliresina cinza rústico boho chic plantas orgânicas permanentes secas", "creme de pentear nutri waves 500g apse", "creme de pentear nutri waves 500g ápice", "creme hidratante corporal english rose mahogany 350ml", "creme para pentear definição siàge pro cronology curvas 300ml", "creme pentear nutritivo ápice crespo power nutrição hidratação ...", "cropped slim básico liso sem estampa confortável modelo slim", "desodorante colônia celestial glow barbour's beauty 60ml perfume feminino fixação prolongada", "essência baunilha original gold 100g", "essência canela spicy gold 100g", "essência frutas vermelhas de 100g", "essência laranja lima de 100g", "essência lavanda francesa de 100g", "essência limão siciliano gold 100g", "essência madeira oriente pp gold 100g", "essência morango gold 100g", "essência perfume da princesa 100g", "eudora lyra loção hidratante desodorante corporal 150ml", "file sardinha s/ pele c/ alcaparras e azeite 125 grs", "file sardinha s/ pele c/ cebola e azeite 125grs", "garrafa térmica gocase urban inox parede dupla isolada 500ml", "gelatina acidificante nutri waves apice 300ml", "gelatina ativadora e umidificadora cachos apice 300ml", "gelatina umidificadora e ativadora crespo power 300ml apice", "gocase mochila escolar de 2 rodinhas infantil modelo play (preto ..", "godo shusei autêntico umeshu uguisuku vinho de ameixa tinto, 17,5 fl oz (495 ml)", "hidratante corporal la bella itália 200 ml chipre moderno frutal", "hidratante facial pele de porcelana", "hidratante spa dos pés cora pistache pote 250g", "home spray 250ml essencia lavanda", "joelheira antiderrapante bebê engatinhar - buba azul ou rosa ou .", "kit home bar gipsy ketel one acessórios para drinks", "l'occitane au brésil - manteiga de banho bacuri 150 ml", "la martina , camiseta , couro , barra . tamanho g cor paçoca , stone", "leave-in 2 em 1 bubbles hipoalergênico para cão gato 500ml", "legging c/ bolso lateral penelope g", "lescent varejo ltda -deo colonia no 2 - 25ml", "licor de ameixa japonesa kishu nanko umeshu 720ml |", "licor de ameixa umeshu chiebijin koucha 720ml ci-03 - e-sakê by ...", "licor de ameixa umeshu kurouma 700ml ci-03 - e-sakê by skae", "livro a obdiência que protege sergio celestrino", "mahogany espuma de banhp flor de laranjeira 200 ml", "mahogany la bella italia hodratante corporal 2", "manteigueira francesa colmeia vidro lyor premium", "mascara capilar apice nutri waves 300g", "mascara hidratante nutritiva apice cachos 300g", "melissa flip flop slim v original nº. 38", "melissa ladylike 39/40", "minivasos em cerâmica – 3 peças - casa allure", "mochila de carrinho 2 rodas play - clear", "mochila de carrinho 2 rodas play - homem-aranha - classic ...", "mochila de carrinho 2 rodas play - minnie classical rose - mochila ..", "mochila de carrinho 4 rodas fun - azul", "mochila de carrinho 4 rodas fun - lilás", "mochila de carrinho 4 rodas fun - preta", "mochila escolar de 2 rodinhas play - gocase", "molho mrs chicken mrs taste - 320g", "multivitamínico complete, 90 cápsulas, complete bari", "oleo vegetal de girassol 100ml by samia", "organizador multiuso 10 cm .", "pijama moletinho flanelado de frio adulto feminino", "refil difusor de aromas verbena 250ml", "riachuelo - tamanco solo+ cross verao nº. 37", "serum corporal clareador blemish care barbour's beauty 150g sem fragrância", "sex massager high water g spot", "shine 3 em 1 revestimento 300ml brilho proteção", "shorts modelador corporal alta compressão tamanho m", "top alice amarelo neon gg", "torneira misturador monocomando cascata cromado", "vaso de vidro com relevo círculos decorativo 23x12cm | challenge decor", "vaso decorativo de enfeite mesa moderno em vidro orgânico", "vaso decorativo de mesa design orgânico em alto relevo vidro luxo - casa hera maria", "vaso decorativo de mesa em vidro design irregular orgânico de luxo - casa hera maria", "vestido faixa reto preto tamanho g marca aura", "vestido tubinho preto em malha de alfaiataria premium encorpada", "vinho branco garzon reserva sauvignon blanc 750 ml uruguaio", "vinho pêra manca branco - 2023", "vinho rendez vous premier merlot cabernet sauvignon 750m", "ápice condicionador cachos nutritivo | nutrição, selagem", "ápice nutri waves gelatina acidificante e condicionante | ativação e fixação da curvatura com hidratação, brilho e controle de frizz | 300ml", "óleo 10 ml eucalipto glóbulos gt brasil", "óleo essencial alecrin by samia 100% puro 10ml calmante antidepressivo", "óleo essencial tea tree by samia 100% puro 10ml calmante antidepressivo", "óleo finalizador spa dos pés cora pistache 100ml"]);
+// Produtos ativos que estão no site há 6 meses ou mais em 14/12/2026 (primeira
+// aparição no histórico do data.csv, levantada em 12/12). Casa pelo nome da planilha.
+const PROMO_PARADOS = new Set(["amaciante de calos spa dos pés cora alto poder pistache gel 100ml", "apice ativador modelador antifrizz mirra fix hidratação brilho .", "apice cachos shampoo nutritivo - 300ml", "apice creme de pentear nutritivo crespo power hidratação nutrição", "apice crespo power gelatina umidificadora e ativadora 300 ml", "aplique cromado retrovisor ld f250", "ativador e modelador antifrizz cachos 500g apse apice", "bandana babador com mordedor buba algodão estampado animais", "barbours vitamina c clarifer gel - vitamina c gel clareador 100ml gel", "bernardi pra' dei salt conegliano valdobbiadene brut 750ml", "blusa tecido tela regata liso- preto- lez a lez", "blusa térmica poliamida feminina proteção solar uv+50 anti odor tamanho 12", "boticário cuide-se bem creme de pentear babosa 200ml", "cachepot de cimento cinza com texturas e desenhos", "cafeteira venus italiana de aço inox bialetti 4 xícaras", "café torrado moído gourmet bialetti 100% arábica moka 250g", "calça de viscose pareô estampado", "calça legging body for sure com cós transpassado 360° azul .. tamanho m", "calção adidas estro 19 infantil", "camisa regular fit shirt turquoise - tamanho g", "camiseta , assinatura la martin amarelo , sol , stone , tamanho g .", "camiseta masculino adams manga curta básica dry", "camisola selva - girafa", "camisola selva - girafa – nappô", "castiçal pedestal ferro preto mesa bancadas", "chinelo pédireito unissex nº. 39/40", "condicionador apse acidificante nutri waves 300ml", "condicionador hidratante scalp care 300ml - apice", "conj kit trio vasos decorativos em poliresina cinza rústico boho chic plantas orgânicas permanentes secas", "creme de pentear nutri waves 500g apse", "creme de pentear nutri waves 500g ápice", "creme hidratante corporal english rose mahogany 350ml", "creme hidratante desodorante corporal madame rose 200g", "creme para pentear definição siàge pro cronology curvas 300ml", "creme pentear nutritivo ápice crespo power nutrição hidratação ...", "cropped slim básico liso sem estampa confortável modelo slim", "desodorante colônia celestial glow barbour's beauty 60ml perfume feminino fixação prolongada", "essência baunilha original gold 100g", "essência canela spicy gold 100g", "essência frutas vermelhas de 100g", "essência laranja lima de 100g", "essência lavanda francesa de 100g", "essência limão siciliano gold 100g", "essência madeira oriente pp gold 100g", "essência morango gold 100g", "essência perfume da princesa 100g", "essências perfumes importados (rende até 500ml) a “canela mística” é uma essência aromática bastante popular no artesanato e na perfumaria de ambientes. ela combina o calor da canela com notas doces e envolventes, criando uma fragrância intensa e acolhedora.", "essências perfumes importados (rende até 500ml) essencia fasno - é uma fragrância inspirada na atmosfera sofisticada dos hotéis fasano", "eudora lyra loção hidratante desodorante corporal 150ml", "file sardinha s/ pele c/ alcaparras e azeite 125 grs", "file sardinha s/ pele c/ cebola e azeite 125grs", "garrafa térmica gocase urban inox parede dupla isolada 500ml", "gelatina acidificante nutri waves apice 300ml", "gelatina ativadora e umidificadora cachos apice 300ml", "gelatina umidificadora e ativadora crespo power 300ml apice", "gocase mochila escolar de 2 rodinhas infantil modelo play (preto ..", "godo shusei autêntico umeshu uguisuku vinho de ameixa tinto, 17,5 fl oz (495 ml)", "hair tratamento para 3 meses - biogenz serúm capilar", "hidratante facial pele de porcelana", "hidratante spa dos pés cora pistache pote 250g", "home spray 250ml essencia lavanda", "joelheira antiderrapante bebê engatinhar - buba azul ou rosa ou .", "jolie delicate desodorante colônia feminina jequiti 100 ml", "kit home bar gipsy ketel one acessórios para drinks", "l'occitane au brésil - manteiga de banho bacuri 150 ml", "la martina , camiseta , couro , barra . tamanho g cor paçoca , stone", "legging c/ bolso lateral penelope g", "lescent varejo ltda -deo colonia no 2 - 25ml", "licor de ameixa japonesa kishu nanko umeshu 720ml |", "licor de ameixa umeshu chiebijin koucha 720ml ci-03 - e-sakê by ...", "licor de ameixa umeshu kurouma 700ml ci-03 - e-sakê by skae", "limpar o mundo: vidas desperdiçadas, ambiente degradado", "livro a obdiência que protege sergio celestrino", "mahogany espuma de banhp flor de laranjeira 200 ml", "mahogany la bella italia hodratante corporal 2", "manteigueira francesa colmeia vidro lyor premium", "mascara capilar apice nutri waves 300g", "mascara hidratante nutritiva apice cachos 300g", "melissa flip flop slim v original nº. 38", "melissa ladylike 39/40", "minivasos em cerâmica – 3 peças - casa allure", "mochila de carrinho 2 rodas play - clear", "mochila de carrinho 2 rodas play - homem-aranha - classic ...", "mochila de carrinho 2 rodas play - minnie classical rose - mochila ..", "mochila de carrinho 4 rodas fun - azul", "mochila de carrinho 4 rodas fun - lilás", "mochila de carrinho 4 rodas fun - preta", "mochila escolar de 2 rodinhas play - gocase", "molho mrs chicken mrs taste - 320g", "multivitamínico complete, 90 cápsulas, complete bari", "oleo vegetal de girassol 100ml by samia", "organizador multiuso 10 cm .", "perfume laya deo parfum feminino - 50ml", "pijama moletinho flanelado de frio adulto feminino", "refil difusor de aromas verbena 250ml", "repelente spant afasta aves e morcegos 400 ml - dominus |", "riachuelo - tamanco solo+ cross verao nº. 37", "serum corporal clareador blemish care barbour's beauty 150g sem fragrância", "sex massager high water g spot", "shampoo bubbles pet clareador ego 5l", "shampoo hair biogenz 06 meses tratamento capilar 200ml", "shampoo pet neutro pro (ego) 5l (1:10) – bubbles", "shine 3 em 1 revestimento 300ml brilho proteção", "shorts modelador corporal alta compressão tamanho m", "spray perfumado água do mar mareo", "top alice amarelo neon gg", "torneira misturador monocomando cascata cromado", "vaso de vidro com relevo círculos decorativo 23x12cm | challenge decor", "vaso decorativo de enfeite mesa moderno em vidro orgânico", "vaso decorativo de mesa design orgânico em alto relevo vidro luxo - casa hera maria", "vaso decorativo de mesa em vidro design irregular orgânico de luxo - casa hera maria", "vestido faixa reto preto tamanho g marca aura", "vestido tubinho preto em malha de alfaiataria premium encorpada", "vinho branco garzon reserva sauvignon blanc 750 ml uruguaio", "vinho branco português lago vinho verde meio seco 750ml", "vinho pêra manca branco - 2023", "ápice condicionador cachos nutritivo | nutrição, selagem", "ápice nutri waves gelatina acidificante e condicionante | ativação e fixação da curvatura com hidratação, brilho e controle de frizz | 300ml", "óleo essencial alecrin by samia 100% puro 10ml calmante antidepressivo", "óleo finalizador spa dos pés cora pistache 100ml"]);
 function ehParado(p) {
-  return BF_PARADOS.has(String(p.nomePlanilha || p.name).normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase());
+  return PROMO_PARADOS.has(String(p.nomePlanilha || p.name).normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase());
 }
 
 function discountFor(p) {
   if (p && p.precoFinal) return 0;                            // v7.1: preço já é o final
   let d = siteDiscount();
-  if (p && campAtiva()) {                                     // Black Friday: pisos extras, só enquanto a campanha durar
+  if (p && campAtiva()) {                                     // pisos extras da campanha, só enquanto ela durar
     if (PROMO_CAMP.roupas && ehRoupa(p))    d = Math.max(d, PROMO_CAMP.roupas);
     if (PROMO_CAMP.parados && ehParado(p))  d = Math.max(d, PROMO_CAMP.parados);
   }
@@ -3075,7 +3129,7 @@ function promoFlagHTML(p) {
   }
   // v7.1: estojo de Natal com preço final — o selo diz o que é, sem prometer % que não há
   if (p.precoFinal) return '<span class="promo-flag promo-flag-natal">🎄 Natal</span>';
-  // Black Friday: quem tem desconto maior que o do site ganha o selo em qualquer aba
+  // campanha: quem tem desconto maior que o do site ganha o selo em qualquer aba
   if (campAtiva() && discountFor(p) > siteDiscount() + 0.001) {
     return `<span class="${tclass('promo-flag')}">${PROMO_CAMP.label} · −${discountPct(p)}%</span>`;
   }
@@ -3586,7 +3640,7 @@ function buildTicker() {
     promoItems.push({ text: `⏳ ${PROMO_CAMP.label} começa ${inicioLabel()} — ${pctCamp}% OFF em TUDO`, action: () => goToCategory(CAT_CAMP) });
   } else if (faseCamp === 'ativa') {
     promoItems.push({ text: `${PROMO_CAMP.emoji || '💎'} ${(PROMO_CAMP.nome || PROMO_CAMP.label).toUpperCase()} — ${pctCamp}% OFF no site inteiro`, action: () => goToCategory(CAT_CAMP) });
-    if (PROMO_CAMP.roupas) promoItems.push({ text: `👗 Roupas com ${Math.round(PROMO_CAMP.roupas * 100)}% OFF — só hoje`, action: () => goToCategory('Moda & Calçados') });
+    if (PROMO_CAMP.roupas) promoItems.push({ text: `👗 Roupas com ${Math.round(PROMO_CAMP.roupas * 100)}% OFF${PROMO_CAMP.end - PROMO_CAMP.start <= 86400000 ? ' — só hoje' : ''}`, action: () => goToCategory('Moda & Calçados') });
   }
   if (tabPaisVisivel()) {
     const pctPais = Math.round(Math.max(siteDiscount(), PROMO_PAIS.discount) * 100);
@@ -3632,7 +3686,7 @@ function buildTicker() {
   // v3: rótulo da faixa acompanha a campanha
   const lbl = wrap.querySelector('.ticker-label');
   if (lbl) lbl.textContent = faseCamp === 'ativa' ? ((PROMO_CAMP.emoji || '💎') + ' ' + (PROMO_CAMP.nome || PROMO_CAMP.label))
-    : (faseCamp === 'antes' ? ('⏳ ' + PROMO_CAMP.label) : '🔥 Destaques');
+    : ((faseCamp === 'antes' && PROMO_CAMP.teaser) ? ('⏳ ' + PROMO_CAMP.label) : '🔥 Destaques');
 
   wrap.style.display = 'flex';
 }
